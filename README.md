@@ -1,6 +1,6 @@
 # Andrei Vergara — Portfolio
 
-My personal portfolio: projects, photography and video, and an about page with my CV. I'm studying Computer Science and Statistics at the University of Auckland, finishing in 2026.
+My personal portfolio: projects, photography and video, and an about page with my CV. I'm studying Computer Science and Statistics at the University of Auckland, finishing in 2027.
 
 **Live site: [johnvergara.net](https://johnvergara.net/)**
 
